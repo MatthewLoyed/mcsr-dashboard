@@ -1,0 +1,98 @@
+Analysis associated with user: pinamejeff
+Timestamp: 2026-02-18T21:56:51.280Z
+
+Found 10 matches.
+
+--------------------------------------------------
+Match ID: 6734772
+  Death Event Found: projectelo.timeline.death at 289099
+  Preceding Events (Newest First):
+    - projectelo.timeline.forfeit (301489)
+  [Current Logic] Final Location: Overworld
+  [New Logic] Final Location: Overworld (Triggered by: null)
+
+--------------------------------------------------
+Match ID: 6693740
+  Death Event Found: projectelo.timeline.death at 956695
+  Preceding Events (Newest First):
+    - projectelo.timeline.forfeit (966257)
+  [Current Logic] Final Location: Overworld
+  [New Logic] Final Location: Overworld (Triggered by: null)
+
+--------------------------------------------------
+Match ID: 6685897
+  Death Event Found: projectelo.timeline.death_spawnpoint at 2142415
+  Preceding Events (Newest First):
+    - projectelo.timeline.blind_travel (2152906)
+    - end.root (2205132)
+    - story.enter_the_end (2205160)
+    - projectelo.timeline.dragon_death (2288869)
+    - story.follow_ender_eye (2292192)
+  [Current Logic] Final Location: End
+  [New Logic] Final Location: End (Triggered by: story.enter_the_end)
+
+--------------------------------------------------
+Match ID: 6683506
+  No death event found.
+
+--------------------------------------------------
+Match ID: 6679600
+  Death Event Found: projectelo.timeline.death at 124951
+  Preceding Events (Newest First):
+    - nether.find_bastion (127347)
+    - husbandry.root (158313)
+    - nether.distract_piglin (169774)
+    - nether.loot_bastion (172957)
+    - nether.obtain_crying_obsidian (211444)
+    - story.smelt_iron (211457)
+    - story.iron_tools (216858)
+  [Current Logic] Final Location: Bastion
+  [New Logic] Final Location: Bastion (Triggered by: nether.find_bastion)
+
+--------------------------------------------------
+Match ID: 6679119
+  Death Event Found: projectelo.timeline.death at 1353790
+  Preceding Events (Newest First):
+    - projectelo.timeline.forfeit (1378366)
+  [Current Logic] Final Location: Overworld
+  [New Logic] Final Location: Overworld (Triggered by: null)
+
+--------------------------------------------------
+Match ID: 6638441
+  Death Event Found: projectelo.timeline.death at 772605
+  Preceding Events (Newest First):
+    - husbandry.root (1096914)
+    - projectelo.timeline.forfeit (1122588)
+  [Current Logic] Final Location: Overworld
+  [New Logic] Final Location: Overworld (Triggered by: null)
+
+--------------------------------------------------
+Match ID: 6636523
+  Death Event Found: projectelo.timeline.death_spawnpoint at 921035
+  Preceding Events (Newest First):
+  [Current Logic] Final Location: Overworld
+  [New Logic] Final Location: Overworld (Triggered by: null)
+
+--------------------------------------------------
+Match ID: 6635639
+  Death Event Found: projectelo.timeline.death at 361677
+  Preceding Events (Newest First):
+    - projectelo.timeline.reset (365612)
+    - story.smelt_iron (397181)
+    - story.mine_stone (400625)
+  [Current Logic] Final Location: Overworld
+  [New Logic] Final Location: Overworld (Triggered by: null)
+
+--------------------------------------------------
+Match ID: 6635130
+  Death Event Found: projectelo.timeline.death_spawnpoint at 732103
+  Preceding Events (Newest First):
+    - story.follow_ender_eye (839529)
+    - story.enter_the_end (894471)
+    - end.root (894488)
+    - nether.find_fortress (973971)
+    - nether.obtain_blaze_rod (1001510)
+    - projectelo.timeline.dragon_death (1066583)
+    - projectelo.timeline.blind_travel (1071478)
+  [Current Logic] Final Location: End
+  [New Logic] Final Location: End (Triggered by: story.enter_the_end)

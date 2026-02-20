@@ -1,0 +1,175 @@
+{
+    "uuid": "1507c19441e7403ea1898f9f0985d6ac",
+    "nickname": "Pinamejeff",
+    "roleType": 1,
+    "eloRate": 950,
+    "eloRank": 7395,
+    "achievements": {
+        "display": [
+            {
+                "id": "playtime",
+                "date": 1769479661,
+                "data": [],
+                "level": 5,
+                "value": 278624265,
+                "goal": 360000000
+            },
+            {
+                "id": "playedMatches",
+                "date": 1770511540,
+                "data": [],
+                "level": 7,
+                "value": 232,
+                "goal": 500
+            },
+            {
+                "id": "bestTime",
+                "date": 1765601145,
+                "data": [],
+                "level": 3,
+                "value": 1008977,
+                "goal": 899999
+            }
+        ],
+        "total": [
+            {
+                "id": "ironPickless",
+                "date": 1770164621,
+                "data": [],
+                "level": 1,
+                "value": null,
+                "goal": null
+            },
+            {
+                "id": "wins",
+                "date": 1771041434,
+                "data": [],
+                "level": 6,
+                "value": 106,
+                "goal": 200
+            },
+            {
+                "id": "highestWinStreak",
+                "date": 1761877101,
+                "data": [],
+                "level": 5,
+                "value": 10,
+                "goal": 15
+            }
+        ]
+    },
+    "timestamp": {
+        "nextDecay": null,
+        "firstOnline": 1752018575,
+        "lastOnline": 1771367757,
+        "lastRanked": 1771290996
+    },
+    "statistics": {
+        "season": {
+            "bestTime": {
+                "ranked": 1008977,
+                "casual": 1180888
+            },
+            "highestWinStreak": {
+                "ranked": 6,
+                "casual": 3
+            },
+            "currentWinStreak": {
+                "ranked": 1,
+                "casual": 3
+            },
+            "playedMatches": {
+                "ranked": 111,
+                "casual": 3
+            },
+            "playtime": {
+                "ranked": 129414599,
+                "casual": 3588244
+            },
+            "completionTime": {
+                "ranked": 37204248,
+                "casual": 2580907
+            },
+            "forfeits": {
+                "ranked": 0,
+                "casual": 0
+            },
+            "completions": {
+                "ranked": 27,
+                "casual": 2
+            },
+            "wins": {
+                "ranked": 50,
+                "casual": 3
+            },
+            "loses": {
+                "ranked": 34,
+                "casual": 0
+            }
+        },
+        "total": {
+            "bestTime": {
+                "ranked": 1008977,
+                "casual": 1180888
+            },
+            "highestWinStreak": {
+                "ranked": 10,
+                "casual": 4
+            },
+            "currentWinStreak": {
+                "ranked": 1,
+                "casual": 3
+            },
+            "playedMatches": {
+                "ranked": 232,
+                "casual": 39
+            },
+            "playtime": {
+                "ranked": 278624265,
+                "casual": 45984935
+            },
+            "completionTime": {
+                "ranked": 62451463,
+                "casual": 14142524
+            },
+            "forfeits": {
+                "ranked": 12,
+                "casual": 12
+            },
+            "completions": {
+                "ranked": 42,
+                "casual": 8
+            },
+            "wins": {
+                "ranked": 106,
+                "casual": 16
+            },
+            "loses": {
+                "ranked": 70,
+                "casual": 15
+            }
+        }
+    },
+    "connections": {
+        "youtube": {
+            "id": "UCMlFJj2uxZMJot4SpRB9gJQ",
+            "name": "Pinamejeff"
+        },
+        "discord": {
+            "id": "696534520354046042",
+            "name": "pinamejeff"
+        }
+    },
+    "weeklyRaces": [],
+    "country": "us",
+    "seasonResult": {
+        "last": {
+            "eloRate": 950,
+            "eloRank": 7395,
+            "phasePoint": 0
+        },
+        "highest": 950,
+        "lowest": 621,
+        "phases": []
+    }
+}

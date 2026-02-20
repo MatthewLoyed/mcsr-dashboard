@@ -1,0 +1,133 @@
+Overworld Type Analysis for user: pinamejeff
+Timestamp: 2026-02-20T01:48:15.435Z
+
+Match ID: 6841779
+  Timeline Events:
+    - [14093] story.form_obsidian {"uuid":"1507c19441e7403ea1898f9f0985d6ac","time":14093,"type":"story.form_obsidian"}
+    - [33864] story.root {"uuid":"1507c19441e7403ea1898f9f0985d6ac","time":33864,"type":"story.root"}
+    - [43114] story.mine_stone {"uuid":"1507c19441e7403ea1898f9f0985d6ac","time":43114,"type":"story.mine_stone"}
+    - [106368] story.enter_the_nether {"uuid":"1507c19441e7403ea1898f9f0985d6ac","time":106368,"type":"story.enter_the_nether"}
+    - [106368] nether.root {"uuid":"1507c19441e7403ea1898f9f0985d6ac","time":106368,"type":"nether.root"}
+    - [137219] nether.find_bastion {"uuid":"1507c19441e7403ea1898f9f0985d6ac","time":137219,"type":"nether.find_bastion"}
+    - [202526] husbandry.root {"uuid":"1507c19441e7403ea1898f9f0985d6ac","time":202526,"type":"husbandry.root"}
+    - [216993] nether.loot_bastion {"uuid":"1507c19441e7403ea1898f9f0985d6ac","time":216993,"type":"nether.loot_bastion"}
+    - [220115] nether.obtain_crying_obsidian {"uuid":"1507c19441e7403ea1898f9f0985d6ac","time":220115,"type":"nether.obtain_crying_obsidian"}
+    - [224372] story.smelt_iron {"uuid":"1507c19441e7403ea1898f9f0985d6ac","time":224372,"type":"story.smelt_iron"}
+    - [252956] story.iron_tools {"uuid":"1507c19441e7403ea1898f9f0985d6ac","time":252956,"type":"story.iron_tools"}
+    - [372677] adventure.kill_a_mob {"uuid":"1507c19441e7403ea1898f9f0985d6ac","time":372677,"type":"adventure.kill_a_mob"}
+    - [372678] adventure.root {"uuid":"1507c19441e7403ea1898f9f0985d6ac","time":372678,"type":"adventure.root"}
+    - [738557] projectelo.timeline.death {"uuid":"1507c19441e7403ea1898f9f0985d6ac","time":738557,"type":"projectelo.timeline.death"}
+
+Match ID: 6840462
+  Timeline Events:
+    - [32480] story.smelt_iron {"uuid":"1507c19441e7403ea1898f9f0985d6ac","time":32480,"type":"story.smelt_iron"}
+    - [32481] story.form_obsidian {"uuid":"1507c19441e7403ea1898f9f0985d6ac","time":32481,"type":"story.form_obsidian"}
+    - [36189] story.smelt_iron {"uuid":"fb6305f8282146b780f02a3a166607af","time":36189,"type":"story.smelt_iron"}
+    - [36200] story.form_obsidian {"uuid":"fb6305f8282146b780f02a3a166607af","time":36200,"type":"story.form_obsidian"}
+    - [39825] story.root {"uuid":"1507c19441e7403ea1898f9f0985d6ac","time":39825,"type":"story.root"}
+    - [40384] story.root {"uuid":"fb6305f8282146b780f02a3a166607af","time":40384,"type":"story.root"}
+    - [46885] story.iron_tools {"uuid":"fb6305f8282146b780f02a3a166607af","time":46885,"type":"story.iron_tools"}
+    - [47843] story.mine_stone {"uuid":"fb6305f8282146b780f02a3a166607af","time":47843,"type":"story.mine_stone"}
+    - [50476] story.iron_tools {"uuid":"1507c19441e7403ea1898f9f0985d6ac","time":50476,"type":"story.iron_tools"}
+    - [52657] story.mine_stone {"uuid":"1507c19441e7403ea1898f9f0985d6ac","time":52657,"type":"story.mine_stone"}
+    - [145545] story.lava_bucket {"uuid":"fb6305f8282146b780f02a3a166607af","time":145545,"type":"story.lava_bucket"}
+    - [168993] adventure.root {"uuid":"1507c19441e7403ea1898f9f0985d6ac","time":168993,"type":"adventure.root"}
+    - [180745] story.lava_bucket {"uuid":"1507c19441e7403ea1898f9f0985d6ac","time":180745,"type":"story.lava_bucket"}
+    - [214492] story.enter_the_nether {"uuid":"1507c19441e7403ea1898f9f0985d6ac","time":214492,"type":"story.enter_the_nether"}
+    - [214523] nether.root {"uuid":"1507c19441e7403ea1898f9f0985d6ac","time":214523,"type":"nether.root"}
+    - [216846] story.enter_the_nether {"uuid":"fb6305f8282146b780f02a3a166607af","time":216846,"type":"story.enter_the_nether"}
+    - [216847] nether.root {"uuid":"fb6305f8282146b780f02a3a166607af","time":216847,"type":"nether.root"}
+    - [250860] husbandry.root {"uuid":"1507c19441e7403ea1898f9f0985d6ac","time":250860,"type":"husbandry.root"}
+    - [259551] nether.find_bastion {"uuid":"fb6305f8282146b780f02a3a166607af","time":259551,"type":"nether.find_bastion"}
+    - [281599] husbandry.root {"uuid":"fb6305f8282146b780f02a3a166607af","time":281599,"type":"husbandry.root"}
+    - [286717] nether.find_bastion {"uuid":"1507c19441e7403ea1898f9f0985d6ac","time":286717,"type":"nether.find_bastion"}
+    - [298729] projectelo.timeline.death {"uuid":"1507c19441e7403ea1898f9f0985d6ac","time":298729,"type":"projectelo.timeline.death"}
+    - [376343] nether.loot_bastion {"uuid":"1507c19441e7403ea1898f9f0985d6ac","time":376343,"type":"nether.loot_bastion"}
+    - [388709] nether.obtain_crying_obsidian {"uuid":"fb6305f8282146b780f02a3a166607af","time":388709,"type":"nether.obtain_crying_obsidian"}
+    - [397254] story.obtain_armor {"uuid":"fb6305f8282146b780f02a3a166607af","time":397254,"type":"story.obtain_armor"}
+    - [411231] projectelo.timeline.death {"uuid":"1507c19441e7403ea1898f9f0985d6ac","time":411231,"type":"projectelo.timeline.death"}
+    - [443371] nether.loot_bastion {"uuid":"fb6305f8282146b780f02a3a166607af","time":443371,"type":"nether.loot_bastion"}
+    - [539114] nether.obtain_crying_obsidian {"uuid":"1507c19441e7403ea1898f9f0985d6ac","time":539114,"type":"nether.obtain_crying_obsidian"}
+    - [574509] nether.find_fortress {"uuid":"fb6305f8282146b780f02a3a166607af","time":574509,"type":"nether.find_fortress"}
+    - [595827] adventure.root {"uuid":"fb6305f8282146b780f02a3a166607af","time":595827,"type":"adventure.root"}
+    - [595845] adventure.kill_a_mob {"uuid":"fb6305f8282146b780f02a3a166607af","time":595845,"type":"adventure.kill_a_mob"}
+    - [596316] nether.obtain_blaze_rod {"uuid":"fb6305f8282146b780f02a3a166607af","time":596316,"type":"nether.obtain_blaze_rod"}
+    - [692158] projectelo.timeline.blind_travel {"uuid":"fb6305f8282146b780f02a3a166607af","time":692158,"type":"projectelo.timeline.blind_travel"}
+    - [791821] adventure.kill_a_mob {"uuid":"1507c19441e7403ea1898f9f0985d6ac","time":791821,"type":"adventure.kill_a_mob"}
+    - [830725] story.follow_ender_eye {"uuid":"fb6305f8282146b780f02a3a166607af","time":830725,"type":"story.follow_ender_eye"}
+    - [852956] story.obtain_armor {"uuid":"1507c19441e7403ea1898f9f0985d6ac","time":852956,"type":"story.obtain_armor"}
+    - [1030331] story.enter_the_end {"uuid":"fb6305f8282146b780f02a3a166607af","time":1030331,"type":"story.enter_the_end"}
+    - [1030332] end.root {"uuid":"fb6305f8282146b780f02a3a166607af","time":1030332,"type":"end.root"}
+    - [1036197] nether.find_fortress {"uuid":"1507c19441e7403ea1898f9f0985d6ac","time":1036197,"type":"nether.find_fortress"}
+    - [1054681] nether.obtain_blaze_rod {"uuid":"1507c19441e7403ea1898f9f0985d6ac","time":1054681,"type":"nether.obtain_blaze_rod"}
+    - [1058955] adventure.ol_betsy {"uuid":"fb6305f8282146b780f02a3a166607af","time":1058955,"type":"adventure.ol_betsy"}
+    - [1067339] adventure.shoot_arrow {"uuid":"fb6305f8282146b780f02a3a166607af","time":1067339,"type":"adventure.shoot_arrow"}
+    - [1131564] projectelo.timeline.dragon_death {"uuid":"fb6305f8282146b780f02a3a166607af","time":1131564,"type":"projectelo.timeline.dragon_death"}
+
+Match ID: 6839506
+  Timeline Events:
+
+Match ID: 6800685
+  Timeline Events:
+    - [20176] story.obtain_armor {"uuid":"0c952246c2f84564a176617242ade832","time":20176,"type":"story.obtain_armor"}
+    - [20182] story.smelt_iron {"uuid":"0c952246c2f84564a176617242ade832","time":20182,"type":"story.smelt_iron"}
+    - [26655] story.root {"uuid":"0c952246c2f84564a176617242ade832","time":26655,"type":"story.root"}
+    - [29759] story.iron_tools {"uuid":"0c952246c2f84564a176617242ade832","time":29759,"type":"story.iron_tools"}
+    - [30810] story.mine_stone {"uuid":"0c952246c2f84564a176617242ade832","time":30810,"type":"story.mine_stone"}
+    - [44107] story.obtain_armor {"uuid":"1507c19441e7403ea1898f9f0985d6ac","time":44107,"type":"story.obtain_armor"}
+    - [44131] story.smelt_iron {"uuid":"1507c19441e7403ea1898f9f0985d6ac","time":44131,"type":"story.smelt_iron"}
+    - [51214] story.root {"uuid":"1507c19441e7403ea1898f9f0985d6ac","time":51214,"type":"story.root"}
+    - [70401] story.iron_tools {"uuid":"1507c19441e7403ea1898f9f0985d6ac","time":70401,"type":"story.iron_tools"}
+    - [72836] story.mine_stone {"uuid":"1507c19441e7403ea1898f9f0985d6ac","time":72836,"type":"story.mine_stone"}
+    - [134383] story.lava_bucket {"uuid":"0c952246c2f84564a176617242ade832","time":134383,"type":"story.lava_bucket"}
+    - [152900] husbandry.root {"uuid":"0c952246c2f84564a176617242ade832","time":152900,"type":"husbandry.root"}
+    - [153610] nether.root {"uuid":"0c952246c2f84564a176617242ade832","time":153610,"type":"nether.root"}
+    - [153626] story.enter_the_nether {"uuid":"0c952246c2f84564a176617242ade832","time":153626,"type":"story.enter_the_nether"}
+    - [193419] story.lava_bucket {"uuid":"1507c19441e7403ea1898f9f0985d6ac","time":193419,"type":"story.lava_bucket"}
+    - [218967] nether.find_bastion {"uuid":"0c952246c2f84564a176617242ade832","time":218967,"type":"nether.find_bastion"}
+    - [226905] nether.root {"uuid":"1507c19441e7403ea1898f9f0985d6ac","time":226905,"type":"nether.root"}
+    - [226905] story.enter_the_nether {"uuid":"1507c19441e7403ea1898f9f0985d6ac","time":226905,"type":"story.enter_the_nether"}
+    - [227059] husbandry.root {"uuid":"1507c19441e7403ea1898f9f0985d6ac","time":227059,"type":"husbandry.root"}
+    - [244514] nether.loot_bastion {"uuid":"0c952246c2f84564a176617242ade832","time":244514,"type":"nether.loot_bastion"}
+    - [247060] nether.distract_piglin {"uuid":"0c952246c2f84564a176617242ade832","time":247060,"type":"nether.distract_piglin"}
+    - [260012] story.form_obsidian {"uuid":"0c952246c2f84564a176617242ade832","time":260012,"type":"story.form_obsidian"}
+    - [282000] nether.obtain_crying_obsidian {"uuid":"0c952246c2f84564a176617242ade832","time":282000,"type":"nether.obtain_crying_obsidian"}
+    - [285113] nether.find_bastion {"uuid":"1507c19441e7403ea1898f9f0985d6ac","time":285113,"type":"nether.find_bastion"}
+    - [329261] nether.loot_bastion {"uuid":"1507c19441e7403ea1898f9f0985d6ac","time":329261,"type":"nether.loot_bastion"}
+    - [335439] nether.obtain_crying_obsidian {"uuid":"1507c19441e7403ea1898f9f0985d6ac","time":335439,"type":"nether.obtain_crying_obsidian"}
+    - [411511] story.form_obsidian {"uuid":"1507c19441e7403ea1898f9f0985d6ac","time":411511,"type":"story.form_obsidian"}
+    - [501275] nether.find_fortress {"uuid":"0c952246c2f84564a176617242ade832","time":501275,"type":"nether.find_fortress"}
+    - [522586] adventure.root {"uuid":"0c952246c2f84564a176617242ade832","time":522586,"type":"adventure.root"}
+    - [522604] adventure.kill_a_mob {"uuid":"0c952246c2f84564a176617242ade832","time":522604,"type":"adventure.kill_a_mob"}
+    - [526776] nether.obtain_blaze_rod {"uuid":"0c952246c2f84564a176617242ade832","time":526776,"type":"nether.obtain_blaze_rod"}
+    - [593222] nether.find_fortress {"uuid":"1507c19441e7403ea1898f9f0985d6ac","time":593222,"type":"nether.find_fortress"}
+    - [597333] projectelo.timeline.blind_travel {"uuid":"0c952246c2f84564a176617242ade832","time":597333,"type":"projectelo.timeline.blind_travel"}
+    - [612418] adventure.root {"uuid":"1507c19441e7403ea1898f9f0985d6ac","time":612418,"type":"adventure.root"}
+    - [612435] adventure.kill_a_mob {"uuid":"1507c19441e7403ea1898f9f0985d6ac","time":612435,"type":"adventure.kill_a_mob"}
+    - [632820] nether.obtain_blaze_rod {"uuid":"1507c19441e7403ea1898f9f0985d6ac","time":632820,"type":"nether.obtain_blaze_rod"}
+    - [719911] projectelo.timeline.blind_travel {"uuid":"1507c19441e7403ea1898f9f0985d6ac","time":719911,"type":"projectelo.timeline.blind_travel"}
+    - [794874] story.follow_ender_eye {"uuid":"0c952246c2f84564a176617242ade832","time":794874,"type":"story.follow_ender_eye"}
+    - [1108271] story.follow_ender_eye {"uuid":"1507c19441e7403ea1898f9f0985d6ac","time":1108271,"type":"story.follow_ender_eye"}
+    - [1173979] end.root {"uuid":"0c952246c2f84564a176617242ade832","time":1173979,"type":"end.root"}
+    - [1173995] story.enter_the_end {"uuid":"0c952246c2f84564a176617242ade832","time":1173995,"type":"story.enter_the_end"}
+    - [1232934] end.root {"uuid":"1507c19441e7403ea1898f9f0985d6ac","time":1232934,"type":"end.root"}
+    - [1232934] story.enter_the_end {"uuid":"1507c19441e7403ea1898f9f0985d6ac","time":1232934,"type":"story.enter_the_end"}
+    - [1272285] adventure.shoot_arrow {"uuid":"0c952246c2f84564a176617242ade832","time":1272285,"type":"adventure.shoot_arrow"}
+    - [1324807] projectelo.timeline.dragon_death {"uuid":"1507c19441e7403ea1898f9f0985d6ac","time":1324807,"type":"projectelo.timeline.dragon_death"}
+
+Match ID: 6799708
+  Timeline Events:
+    - [12525] story.form_obsidian {"uuid":"1507c19441e7403ea1898f9f0985d6ac","time":12525,"type":"story.form_obsidian"}
+    - [28758] story.root {"uuid":"1507c19441e7403ea1898f9f0985d6ac","time":28758,"type":"story.root"}
+    - [42668] story.iron_tools {"uuid":"1507c19441e7403ea1898f9f0985d6ac","time":42668,"type":"story.iron_tools"}
+    - [51178] story.mine_stone {"uuid":"1507c19441e7403ea1898f9f0985d6ac","time":51178,"type":"story.mine_stone"}
+    - [81261] adventure.root {"uuid":"1507c19441e7403ea1898f9f0985d6ac","time":81261,"type":"adventure.root"}
+    - [152510] story.enter_the_nether {"uuid":"1507c19441e7403ea1898f9f0985d6ac","time":152510,"type":"story.enter_the_nether"}
+    - [152510] nether.root {"uuid":"1507c19441e7403ea1898f9f0985d6ac","time":152510,"type":"nether.root"}
+    - [236205] nether.find_bastion {"uuid":"1507c19441e7403ea1898f9f0985d6ac","time":236205,"type":"nether.find_bastion"}
+    - [245662] nether.loot_bastion {"uuid":"1507c19441e7403ea1898f9f0985d6ac","time":245662,"type":"nether.loot_bastion"}
+    - [248309] nether.obtain_crying_obsidian {"uuid":"1507c19441e7403ea1898f9f0985d6ac","time":248309,"type":"nether.obtain_crying_obsidian"}
+    - [353143] husbandry.root {"uuid":"1507c19441e7403ea1898f9f0985d6ac","time":353143,"type":"husbandry.root"}
+    - [454075] story.smelt_iron {"uuid":"1507c19441e7403ea1898f9f0985d6ac","time":454075,"type":"story.smelt_iron"}
+    - [869751] projectelo.timeline.forfeit {"uuid":"1507c19441e7403ea1898f9f0985d6ac","time":869751,"type":"projectelo.timeline.forfeit"}
+
